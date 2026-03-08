@@ -1,24 +1,40 @@
 # SnapSplit 🧾
 
-SnapSplit is a smart bill splitting web app.
+SnapSplit is an AI-powered bill splitting web app.
 
-Features:
-- Add people and items
+It allows users to scan receipts, detect items automatically, and split expenses among friends easily.
+
+---
+
+## Features
+
+- Add people quickly (press Enter)
+- Add items manually
+- AI receipt scanning using OCR
 - Assign who ate what
 - Split items equally
-- Quantity tracking
+- Quantity adjustment
 - Tax and tip distribution
-- AI receipt scanning using Tesseract OCR
-- Assignment progress indicator
+- Assignment progress tracker
 
-Tech Stack:
+---
+
+## Tech Stack
+
 - HTML
 - CSS
 - JavaScript
 - Tesseract.js (OCR)
 
-Usage:
-1. Add people
-2. Add or scan bill
-3. Assign items
-4. View split totals
+---
+
+## Usage
+
+1. Add people to the group
+2. Scan a receipt or add items manually
+3. Assign items to people
+4. View the final split
+
+---
+
+## Project Structure
