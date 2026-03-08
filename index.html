@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SnapSplit</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h1>SnapSplit 🧾</h1>
+<p>Fair & fast bill splitting</p>
+</header>
+
+
+<section class="card">
+
+<h2>1. Who's Splitting?</h2>
+
+<div class="input-group">
+<input id="personInput" placeholder="Name">
+<button id="addPersonBtn" class="btn-primary">Add</button>
+</div>
+
+<div id="peopleList" class="tags-container"></div>
+
+</section>
+
+
+<section class="card">
+
+<h2>Scan Bill (AI)</h2>
+
+<input type="file" id="receiptInput" accept="image/*">
+
+<button id="scanBtn" class="btn-primary">
+Scan Receipt
+</button>
+
+<p id="scanStatus"></p>
+
+</section>
+
+
+<section class="card">
+
+<h2>2. Add Items</h2>
+
+<div class="input-row">
+<input id="itemName" placeholder="Item name">
+<input id="itemPrice" type="number" placeholder="Price">
+<button id="addItemBtn" class="btn-primary">Add</button>
+</div>
+
+<button id="assignAllBtn" class="btn-primary">
+Assign all items to everyone
+</button>
+
+<div id="itemsContainer"></div>
+
+</section>
+
+
+<section class="card">
+
+<h2>3. Final Split</h2>
+
+<div class="tax-tip-row">
+<label>Tax ₹ <input id="taxInput" type="number" value="0"></label>
+<label>Tip ₹ <input id="tipInput" type="number" value="0"></label>
+</div>
+
+<div id="assignmentStatus"></div>
+
+<div id="resultsList"></div>
+
+<div class="grand-total">
+<span>Total Bill</span>
+<span id="grandTotalDisplay">₹0.00</span>
+</div>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
